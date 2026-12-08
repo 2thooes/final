@@ -1,0 +1,2 @@
+docker build -t sep300-chat-server .
+docker run -d --name chat-server -p 5000:5000 sep300-chat-server
